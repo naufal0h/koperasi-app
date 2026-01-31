@@ -1,0 +1,188 @@
+# 🏪 Koperasi App — Fullstack Web Application
+
+Aplikasi **Koperasi App** adalah aplikasi web **fullstack** berbasis **React + Node.js + SQLite** yang digunakan untuk mengelola data barang koperasi, transaksi **Instock / Outstock**, serta menampilkan **dashboard statistik** dengan UI modern berbasis **Tailwind CSS**.
+
+Aplikasi ini dirancang agar:
+
+* Bisa **berjalan secara lokal**
+* Memiliki arsitektur **frontend & backend terpisah**
+* Mudah dikembangkan dan dipresentasikan
+
+---
+
+## ✨ Fitur Utama
+
+### 📦 Manajemen Barang (CRUD)
+
+* Tambah barang
+* Edit barang
+* Hapus barang
+* Lihat stok real-time
+
+### 🔄 Transaksi Stok
+
+* **Instock (IN)** → menambah stok
+* **Outstock (OUT)** → mengurangi stok
+* Validasi stok (tidak boleh minus)
+* Riwayat transaksi tersimpan
+
+### 📊 Dashboard Statistik
+
+* Total barang
+* Total transaksi IN
+* Total transaksi OUT
+* Total stok keseluruhan
+
+### 🎨 UI / UX
+
+* Admin panel dengan **sidebar modern**
+* Responsive (desktop & mobile)
+* Modal transaksi
+* Toast notification (tanpa alert)
+* Icon dari Heroicons
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React JS (Vite)
+* Tailwind CSS
+* Axios
+* react-hot-toast
+* Heroicons
+
+### Backend
+
+* Node.js
+* Express.js
+* SQLite3
+* Nodemon
+
+---
+
+## 📂 Struktur Project
+
+```
+koperasi-app/
+│
+├── backend/
+│   ├── server.js
+│   ├── routes.js
+│   └── database.db
+│
+└── frontend/
+    ├── src/
+    │   ├── pages/
+    │   │   ├── Dashboard.jsx
+    │   │   ├── Barang.jsx
+    │   │   └── Transaksi.jsx
+    │   ├── components/
+    │   ├── services/api.js
+    │   └── App.jsx
+    └── main.jsx
+```
+
+---
+
+## ⚙️ Instalasi & Menjalankan Aplikasi
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/naufal0h/koperasi-app.git
+cd koperasi-app
+```
+
+---
+
+### 2️⃣ Setup Backend
+
+```bash
+cd backend
+npm install
+npx nodemon server.js
+```
+
+Backend akan berjalan di:
+
+```
+http://localhost:3000
+```
+
+---
+
+### 3️⃣ Setup Frontend
+
+```bash
+cd ../frontend
+npm install
+npm run dev
+```
+
+Frontend akan berjalan di:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🔐 Validasi & Keamanan
+
+* Validasi **Outstock tidak boleh melebihi stok**
+* Validasi dilakukan di:
+
+  * Frontend (UX cepat)
+  * Backend (data integrity)
+
+---
+
+## 📑 API Endpoint
+
+### Barang
+
+| Method | Endpoint    | Deskripsi          |
+| ------ | ----------- | ------------------ |
+| GET    | /barang     | Ambil semua barang |
+| POST   | /barang     | Tambah barang      |
+| PUT    | /barang/:id | Edit barang        |
+| DELETE | /barang/:id | Hapus barang       |
+
+### Transaksi
+
+| Method | Endpoint   | Deskripsi          |
+| ------ | ---------- | ------------------ |
+| POST   | /transaksi | Instock / Outstock |
+| GET    | /transaksi | Riwayat transaksi  |
+
+---
+
+## 🚀 Pengembangan Selanjutnya (Roadmap)
+
+* Login & Role User (Admin / Staff)
+* Export laporan Excel / PDF
+* Search & pagination
+* Grafik statistik
+* Deploy ke VPS / Cloud
+
+---
+
+## 👨‍💻 Author
+
+**Naufal:** 
+**Project:** Koperasi App
+**Tahun:** 2026
+
+---
+
+## ⭐ Catatan
+
+Aplikasi ini cocok digunakan untuk:
+
+* Tugas akhir / skripsi
+* Demo aplikasi kantor
+* Project portofolio fullstack
+
+Jika repo ini bermanfaat, jangan lupa ⭐ di GitHub 🙌
